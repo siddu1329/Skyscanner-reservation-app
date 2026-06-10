@@ -1,0 +1,38 @@
+@import '~bpk-mixins';
+@import 'bpk-stylesheets/base';
+@import 'bpk-stylesheets/base.css';
+@import 'bpk-stylesheets/font';
+@import 'bpk-stylesheets/font.css';
+
+// Define the missing spacing variable
+$bpk-spacing-xl: 32px;
+
+@mixin container {
+  max-width: $bpk-breakpoint-desktop;
+  margin: 0 auto;
+}
+
+.App {
+  text-align: center;
+  padding: 20px; // Adjusted padding
+}
+
+@import '~bpk-mixins';
+@import 'bpk-stylesheets/base';
+@import 'bpk-stylesheets/base.css';
+@import 'bpk-stylesheets/font';
+@import 'bpk-stylesheets/font.css';
+
+// Define the missing spacing variable
+$bpk-spacing-xl: 32px;
+
+@mixin container {
+  max-width: $bpk-breakpoint-desktop;
+  margin: 0 auto;
+}
+
+.App {
+  text-align: center;
+  padding: 20px; // Adjusted padding
+}
+
